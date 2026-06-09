@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>PaymentsProducer</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Confluent .NET Kafka client — wraps librdkafka -->
+    <PackageReference Include="Confluent.Kafka"           Version="2.4.0" />
+    <!-- JSON serialisation -->
+    <PackageReference Include="System.Text.Json"          Version="8.0.3" />
+    <!-- Structured logging -->
+    <PackageReference Include="Serilog.AspNetCore"        Version="8.0.1" />
+    <PackageReference Include="Serilog.Sinks.Console"     Version="5.0.1" />
+  </ItemGroup>
+
+</Project>
